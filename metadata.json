@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel - Phishing & BEC Detection",
+  "description": "An LLM-based detection system for AI-generated phishing and Business Email Compromise (BEC) attacks, featuring 5-layer hybrid analysis, puzzle human verification, and explainable risk scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
